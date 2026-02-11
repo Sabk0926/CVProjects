@@ -10,8 +10,8 @@ from PySide6.QtWidgets import *
 
 import pyautogui
 
-from .ui import TagWindow
-from .dwell_detector import DwellDetector
+from ui import TagWindow
+from dwell_detector import DwellDetector
 
 pyautogui.FAILSAFE = False
 
